@@ -6,7 +6,7 @@ import certificateImg4 from '../Images/certificate4.jpeg';
 import websiteImg from '../Images/Website.png';
 
 // Dynamically import all images and videos from the Images folder
-const imageModules = import.meta.glob('../Images/*.{png,jpg,jpeg}', { eager: true });
+const imageModules = import.meta.glob('../Images/*.{png,jpg,jpeg,PNG,JPG,JPEG}', { eager: true });
 const allImages = Object.values(imageModules)
   .map(mod => mod.default)
   .filter(src => {
@@ -82,6 +82,7 @@ function Casestudies() {
   const [showAllRealEstate, setShowAllRealEstate] = useState(false);
   const [showAllHealth, setShowAllHealth] = useState(false);
   const [showAllIndustry, setShowAllIndustry] = useState(false);
+  const [showAllOther, setShowAllOther] = useState(false);
 
   const eduVideos = seoVideos.filter(src => {
     const lower = src.toLowerCase();
@@ -90,6 +91,12 @@ function Casestudies() {
   const realEstateVideos = seoVideos.filter(src => src.toLowerCase().includes('mahesh'));
   const healthVideos = seoVideos.filter(src => src.toLowerCase().includes('hospital'));
   const industryVideos = seoVideos.filter(src => src.toLowerCase().includes('ssgt'));
+
+  const otherVideos = seoVideos.filter(src => {
+    const lower = src.toLowerCase();
+    return !lower.includes('school') && !lower.includes('tallyzone') && !lower.includes('gst') &&
+           !lower.includes('mahesh') && !lower.includes('hospital') && !lower.includes('ssgt');
+  });
 
   const displayedSeoImages = showAllSeoImages ? seoImages : seoImages.slice(0, 4); // 4 images for 1 row on medium/large screens
 
@@ -157,6 +164,7 @@ function Casestudies() {
           {renderVideoSection("Real Estate", realEstateVideos, showAllRealEstate, setShowAllRealEstate, "bg-green-500")}
           {renderVideoSection("Health Care", healthVideos, showAllHealth, setShowAllHealth, "bg-red-500")}
           {renderVideoSection("Industries", industryVideos, showAllIndustry, setShowAllIndustry, "bg-yellow-500")}
+          {renderVideoSection("Other Campaigns", otherVideos, showAllOther, setShowAllOther, "bg-purple-500")}
 
           {/* SEO Images */}
           {seoImages.length > 0 && (
