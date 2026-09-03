@@ -317,7 +317,7 @@ function Casestudies() {
         <div className="w-full max-w-4xl mx-auto h-px bg-gradient-to-r from-transparent via-purple-300 to-transparent my-16"></div>
 
         {/* ================= WEBSITE SECTION ================= */}
-        <div className="mb-24">
+        {/* <div className="mb-24">
           <div className="text-center mb-12">
             <h2 className="inline-block text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600 border-b-4 border-pink-200 pb-2">
               Website Projects
@@ -342,7 +342,7 @@ function Casestudies() {
               </div>
             </a>
           </div>
-        </div>
+        </div> */}
 
       </div>
 
