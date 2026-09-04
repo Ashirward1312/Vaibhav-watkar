@@ -1,9 +1,9 @@
 import React, { useState, useRef } from "react";
 import certificateImg from '../Images/certificate.png';
-import certificateImg2 from '../Images/certificate2.png';
+// import certificateImg2 from '../Images/certificate2.png';
 import certificateImg3 from '../Images/certificate3.jpeg';
 import certificateImg4 from '../Images/certificate4.jpeg';
-import websiteImg from '../Images/Website.png';
+// import websiteImg from '../Images/Website.png';
 
 // Dynamically import all images and videos from the Images folder
 const imageModules = import.meta.glob('../Images/*.{png,jpg,jpeg,PNG,JPG,JPEG}', { eager: true });
@@ -278,7 +278,7 @@ function Casestudies() {
               />
             </div>
 
-            <div
+            {/* <div
               className="relative group overflow-hidden rounded-md shadow-lg cursor-pointer border border-purple-100 bg-white hover:shadow-2xl hover:shadow-purple-500/30 transition-all duration-300 w-full"
               onClick={() => setSelectedImage(certificateImg2)}
             >
@@ -287,7 +287,7 @@ function Casestudies() {
                 alt="Certificate 2"
                 className="w-full h-auto object-contain group-hover:scale-[1.02] transition-transform duration-700 p-2"
               />
-            </div>
+            </div> */}
 
             <div
               className="relative group overflow-hidden rounded-md shadow-lg cursor-pointer border border-purple-100 bg-white hover:shadow-2xl hover:shadow-purple-500/30 transition-all duration-300 w-full"
